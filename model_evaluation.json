@@ -1,0 +1,81 @@
+{
+    "dataset_size": 3042,
+    "duplicates_removed": 47,
+    "training_records": 2433,
+    "testing_records": 609,
+    "selected_model": "Support Vector Machine",
+    "models": {
+        "Naive Bayes": {
+            "accuracy": 0.9589,
+            "precision": 1.0,
+            "recall": 0.7596,
+            "f1_score": 0.8634,
+            "false_positive_rate": 0.0,
+            "training_time": 0.0303,
+            "confusion_matrix": [
+                [
+                    505,
+                    0
+                ],
+                [
+                    25,
+                    79
+                ]
+            ]
+        },
+        "Logistic Regression": {
+            "accuracy": 0.9622,
+            "precision": 0.988,
+            "recall": 0.7885,
+            "f1_score": 0.877,
+            "false_positive_rate": 0.002,
+            "training_time": 0.2061,
+            "confusion_matrix": [
+                [
+                    504,
+                    1
+                ],
+                [
+                    22,
+                    82
+                ]
+            ]
+        },
+        "Logistic Regression Balanced": {
+            "accuracy": 0.9901,
+            "precision": 0.9623,
+            "recall": 0.9808,
+            "f1_score": 0.9714,
+            "false_positive_rate": 0.0079,
+            "training_time": 0.2432,
+            "confusion_matrix": [
+                [
+                    501,
+                    4
+                ],
+                [
+                    2,
+                    102
+                ]
+            ]
+        },
+        "Support Vector Machine": {
+            "accuracy": 0.9951,
+            "precision": 1.0,
+            "recall": 0.9712,
+            "f1_score": 0.9854,
+            "false_positive_rate": 0.0,
+            "training_time": 73.406,
+            "confusion_matrix": [
+                [
+                    505,
+                    0
+                ],
+                [
+                    3,
+                    101
+                ]
+            ]
+        }
+    }
+}
